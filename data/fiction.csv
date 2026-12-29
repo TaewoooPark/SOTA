@@ -1,0 +1,87 @@
+date,companySlug,model,effort,placement
+2026-12-31,openai,GPT-6.4 Astra,max,1
+2027-01-06,google,Gemini 4 Oxygen,xhigh,1
+2027-01-12,deepseek,DeepSeek V4.2 Pro,max,4
+2027-01-18,anthropic,Claude Fable 5.3,max,1
+2027-01-25,openai,GPT-6.4 Sol,max,3
+2027-01-30,kimi,Kimi K3.3 Pro,max,2
+2027-02-04,meta,Muse Wonder 1.1,max,4
+2027-02-10,xai,Grok 4.8,xhigh,3
+2027-02-14,anthropic,Claude Opus 5.7,max,1
+2027-02-20,alibaba,Qwen4.5 Max,,4
+2027-02-25,google,Gemini 4 Lithium,xhigh,1
+2027-03-02,openai,GPT-6.5 Astra,max,1
+2027-03-07,mistral,Mistral 5 Large,max,5
+2027-03-12,openai,GPT-6.5 Terra,max,3
+2027-03-18,minimax,MiniMax M4.5,max,2
+2027-03-23,meta,Muse Wonder 2,max,1
+2027-03-29,anthropic,Claude Sonnet 5.7,max,2
+2027-04-02,deepseek,DeepSeek V5 Pro,max,1
+2027-04-08,google,Gemini 4 Silicon,xhigh,1
+2027-04-13,kimi,Kimi K3.5 Flash,max,3
+2027-04-18,xai,Grok 5,xhigh,1
+2027-04-24,openai,GPT-6.6 Astra,max,1
+2027-04-30,zai,GLM-6,max,4
+2027-05-04,anthropic,Claude Opus 5.8,max,1
+2027-05-09,google,Gemini 4 Krypton,xhigh,2
+2027-05-14,aws,Amazon Ergo 2,,4
+2027-05-19,openai,GPT-6.6 Sol,max,2
+2027-05-24,anthropic,Claude Fable 5.4,max,1
+2027-05-30,alibaba,Qwen5 Max,,2
+2027-06-04,kimi,Kimi K4 Pro,max,1
+2027-06-09,deepseek,DeepSeek V5.1,max,2
+2027-06-14,meta,Muse Spark 2,max,3
+2027-06-18,openai,GPT-6.7 Astra,max,1
+2027-06-22,mistral,Mistral 6 Flash,max,3
+2027-06-27,google,Gemini 5 Xenon,xhigh,1
+2027-07-02,anthropic,Claude Opus 5.9,max,1
+2027-07-07,xai,Grok 5.1,xhigh,2
+2027-07-12,openai,GPT-6.7 Terra,max,4
+2027-07-17,meta,Muse Wonder 3,max,1
+2027-07-22,deepseek,DeepSeek V5.2 Pro,max,1
+2027-07-27,minimax,MiniMax M5,max,2
+2027-08-01,openai,GPT-6.8 Astra,max,1
+2027-08-05,google,Gemini 5 Silver,xhigh,1
+2027-08-10,anthropic,Claude Sonnet 5.9,max,2
+2027-08-15,zai,GLM-6.5,max,3
+2027-08-19,kimi,Kimi K4.1 Pro,max,1
+2027-08-23,anthropic,Claude Fable 5.5,max,1
+2027-08-27,openai,GPT-6.8 Sol,max,3
+2027-08-31,xai,Grok 5.2,xhigh,1
+2027-09-04,alibaba,Qwen5.5 Max,,3
+2027-09-08,deepseek,DeepSeek V6 Flash,max,1
+2027-09-12,google,Gemini 5 Gold,xhigh,1
+2027-09-16,openai,GPT-6.9 Astra,max,1
+2027-09-20,meta,Muse Ember 3,max,2
+2027-09-24,anthropic,Claude Opus 6,max,1
+2027-09-28,mistral,Mistral 6 Large,max,2
+2027-10-02,kimi,Kimi K4.2 Pro,max,1
+2027-10-06,openai,GPT-6.9 Sol,max,2
+2027-10-10,anthropic,Claude Sonnet 6,max,1
+2027-10-14,google,Gemini 5 Platinum,xhigh,1
+2027-10-18,meta,Muse Wonder 4,max,1
+2027-10-22,openai,GPT-6.9 Luna,max,3
+2027-10-26,xai,Grok 5.3,xhigh,1
+2027-10-30,deepseek,DeepSeek V6 Pro,max,1
+2027-11-03,alibaba,Qwen6 Max,,2
+2027-11-07,anthropic,Claude Fable 6,max,1
+2027-11-11,google,Gemini 5 Uranium,xhigh,1
+2027-11-15,openai,GPT-7.0 Astra,max,1
+2027-11-19,kimi,Kimi K5,max,2
+2027-11-22,meta,Muse Wonder 5,max,1
+2027-11-25,deepseek,DeepSeek V6.1,max,1
+2027-11-28,anthropic,Claude Opus 6.1,max,1
+2027-12-01,openai,GPT-7.0 Sol,max,1
+2027-12-04,google,Gemini 5 Radium,xhigh,1
+2027-12-07,xai,Grok 6,xhigh,1
+2027-12-10,anthropic,Claude Fable 6.1,max,1
+2027-12-13,openai,GPT-7.0 Terra,max,1
+2027-12-16,kimi,Kimi K5.1 Pro,max,1
+2027-12-18,deepseek,DeepSeek V7,max,1
+2027-12-20,meta,Muse Wonder 6,max,1
+2027-12-22,google,Gemini 5 Fermium,xhigh,1
+2027-12-24,anthropic,Claude Opus 6.2,max,1
+2027-12-25,openai,GPT-7.1 Astra,max,1
+2027-12-26,google,Gemini 5 Nobelium,xhigh,1
+2027-12-27,anthropic,Claude Fable 6.2,max,1
+2027-12-28,google,Gemini 6 Oganesson,xhigh,1

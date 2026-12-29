@@ -1,0 +1,317 @@
+{
+  "alibaba": {
+    "name": "Alibaba",
+    "color": "#ff7018",
+    "logo": "assets/logos/alibaba.svg"
+  },
+  "openai": {
+    "name": "OpenAI",
+    "color": "#1f1f1f",
+    "logo": "assets/logos/openai.svg"
+  },
+  "google": {
+    "name": "Google",
+    "color": "#34A853",
+    "logo": "assets/logos/google.svg"
+  },
+  "mistral": {
+    "name": "Mistral",
+    "color": "#f32e02",
+    "logo": "assets/logos/mistral.svg"
+  },
+  "anthropic": {
+    "name": "Anthropic",
+    "color": "#cc785c",
+    "logo": "assets/logos/anthropic.svg"
+  },
+  "deepseek": {
+    "name": "DeepSeek",
+    "color": "#2243e6",
+    "logo": "assets/logos/deepseek.svg"
+  },
+  "meta": {
+    "name": "Meta",
+    "color": "#0089f4",
+    "logo": "assets/logos/meta.svg"
+  },
+  "inclusionai": {
+    "name": "InclusionAI",
+    "color": "#4fb5ff",
+    "logo": "assets/logos/inclusionai.jpg"
+  },
+  "nvidia": {
+    "name": "NVIDIA",
+    "color": "#76b900",
+    "logo": "assets/logos/nvidia.svg"
+  },
+  "xai": {
+    "name": "SpaceXAI",
+    "color": "#736cd3",
+    "logo": "assets/logos/spacexai.svg"
+  },
+  "zai": {
+    "name": "Z.ai",
+    "color": "#1c7ff8",
+    "logo": "assets/logos/zai.svg"
+  },
+  "ibm": {
+    "name": "IBM",
+    "color": "#0f62fe",
+    "logo": "assets/logos/ibm.svg"
+  },
+  "liquidai": {
+    "name": "Liquid AI",
+    "color": "#7B3AED",
+    "logo": "assets/logos/liquidai.svg"
+  },
+  "ai2": {
+    "name": "Allen Institute for AI",
+    "color": "#F0529C",
+    "logo": "assets/logos/ai2.svg"
+  },
+  "kimi": {
+    "name": "Kimi",
+    "color": "#047AFE",
+    "logo": "assets/logos/kimi.jpg"
+  },
+  "minimax": {
+    "name": "MiniMax",
+    "color": "#EB3568",
+    "logo": "assets/logos/minimax.svg"
+  },
+  "upstage": {
+    "name": "Upstage",
+    "color": "#7c59f5",
+    "logo": "assets/logos/upstage.svg"
+  },
+  "xiaomi": {
+    "name": "Xiaomi",
+    "color": "#ff6900",
+    "logo": "assets/logos/xiaomi.svg"
+  },
+  "aws": {
+    "name": "Amazon",
+    "color": "#FF9900",
+    "logo": "assets/logos/amazon.svg"
+  },
+  "ifm": {
+    "name": "Institute of Foundation Models",
+    "color": "#1521a9",
+    "logo": "assets/logos/ifm.svg"
+  },
+  "ai21-labs": {
+    "name": "AI21 Labs",
+    "color": "#d63864",
+    "logo": "assets/logos/ai21.svg"
+  },
+  "cohere": {
+    "name": "Cohere",
+    "color": "#D18EE2",
+    "logo": "assets/logos/cohere.svg"
+  },
+  "azure": {
+    "name": "Microsoft",
+    "color": "#0078D5",
+    "logo": "assets/logos/microsoft.svg"
+  },
+  "stepfun": {
+    "name": "StepFun",
+    "color": "#00F5E7",
+    "logo": "assets/logos/stepfun.svg"
+  },
+  "lg": {
+    "name": "LG AI Research",
+    "color": "#df3b8a",
+    "logo": "assets/logos/lg.png"
+  },
+  "nous-research": {
+    "name": "Nous Research",
+    "color": "#006fa8",
+    "logo": "assets/logos/nousresearch.jpg"
+  },
+  "perplexity": {
+    "name": "Perplexity",
+    "color": "#1B818E",
+    "logo": "assets/logos/perplexity.svg"
+  },
+  "thinking-machines": {
+    "name": "Thinking Machines",
+    "color": "#676767",
+    "logo": "assets/logos/thinking-machines.svg"
+  },
+  "china-mobile": {
+    "name": "China Mobile",
+    "color": "#00b8ea",
+    "logo": "assets/logos/china-mobile.png"
+  },
+  "openbmb": {
+    "name": "OpenBMB",
+    "color": "#3B62EC",
+    "logo": "assets/logos/openbmb.svg"
+  },
+  "tencent": {
+    "name": "Tencent",
+    "color": "#5CB9FF",
+    "logo": "assets/logos/tencent-hy.svg"
+  },
+  "baidu": {
+    "name": "Baidu",
+    "color": "#2436d8",
+    "logo": "assets/logos/baidu.svg"
+  },
+  "korea-telecom": {
+    "name": "Korea Telecom",
+    "color": "black",
+    "logo": "assets/logos/korea-telecom.png"
+  },
+  "motif-technologies": {
+    "name": "Motif Technologies",
+    "color": "#6a93eb",
+    "logo": "assets/logos/motif.svg"
+  },
+  "multiversecomputing": {
+    "name": "Multiverse Computing",
+    "color": "#f11338",
+    "logo": "assets/logos/multiversecomputing.svg"
+  },
+  "nanbeige": {
+    "name": "Nanbeige",
+    "color": "#023c3e",
+    "logo": "assets/logos/nanbeige.png"
+  },
+  "sarvam": {
+    "name": "Sarvam",
+    "color": "#807D77",
+    "logo": "assets/logos/sarvam.svg"
+  },
+  "ai9star": {
+    "name": "AI9Stars",
+    "color": "#795BCF",
+    "logo": "assets/logos/ai9stars.svg"
+  },
+  "bytedance-seed": {
+    "name": "ByteDance Seed",
+    "color": "#3c8bff",
+    "logo": "assets/logos/bytedance.svg"
+  },
+  "inception": {
+    "name": "Inception",
+    "color": "#021B30",
+    "logo": "assets/logos/inceptionlabs.svg"
+  },
+  "kwaikat": {
+    "name": "KwaiKAT",
+    "color": "#489034",
+    "logo": "assets/logos/kwaikat.svg"
+  },
+  "longcat": {
+    "name": "LongCat",
+    "color": "#2adb65",
+    "logo": "assets/logos/longcat.svg"
+  },
+  "reflection": {
+    "name": "Reflection",
+    "color": "#195428",
+    "logo": "assets/logos/reflection.svg"
+  },
+  "reka-ai": {
+    "name": "Reka AI",
+    "color": "#172136",
+    "logo": "assets/logos/reka.svg"
+  },
+  "agnes-ai": {
+    "name": "Sapiens AI",
+    "color": "#1521a9",
+    "logo": "assets/logos/sapiens.svg"
+  },
+  "servicenow": {
+    "name": "ServiceNow",
+    "color": "#80B6A1",
+    "logo": "assets/logos/servicenow.svg"
+  },
+  "sii": {
+    "name": "Shanghai Innovation Institute",
+    "color": "#0351bc",
+    "logo": "assets/logos/sii.png"
+  },
+  "swiss-ai-initiative": {
+    "name": "Swiss AI Initiative",
+    "color": "#bee9fa",
+    "logo": "assets/logos/swiss-ai-initiative.png"
+  },
+  "trillionlabs": {
+    "name": "Trillion Labs",
+    "color": "#1f2120",
+    "logo": "assets/logos/trillionlabs.svg"
+  },
+  "apodex": {
+    "name": "Apodex",
+    "color": "#0FD9D2",
+    "logo": "assets/logos/apodex.svg"
+  },
+  "arcee": {
+    "name": "Arcee AI",
+    "color": "#008c8d",
+    "logo": "assets/logos/arcee.svg"
+  },
+  "celeris": {
+    "name": "Celeris",
+    "color": "#ff8a75",
+    "logo": "assets/logos/celeris.svg"
+  },
+  "databricks": {
+    "name": "Databricks",
+    "color": "#e4462f",
+    "logo": "assets/logos/databricks.png"
+  },
+  "deepcogito": {
+    "name": "Deep Cogito",
+    "color": "#5080ec",
+    "logo": "assets/logos/deepcogito.png"
+  },
+  "depthfirst": {
+    "name": "depthfirst",
+    "color": "#7366FF",
+    "logo": "assets/logos/depthfirst.svg"
+  },
+  "joy-ai": {
+    "name": "Joy Future Academy",
+    "color": "#E1251B",
+    "logo": "assets/logos/joy-ai.svg"
+  },
+  "naver": {
+    "name": "Naver",
+    "color": "#03c75b",
+    "logo": "assets/logos/naver.webp"
+  },
+  "openchat": {
+    "name": "OpenChat",
+    "color": "#5a80de",
+    "logo": "assets/logos/openchat.png"
+  },
+  "prime-intellect": {
+    "name": "Prime Intellect",
+    "color": "#000000",
+    "logo": "assets/logos/prime-intellect.svg"
+  },
+  "sk-telecom": {
+    "name": "SK Telecom",
+    "color": "#E1002A",
+    "logo": "assets/logos/sktelecom.svg"
+  },
+  "snowflake": {
+    "name": "Snowflake",
+    "color": "#4e9cd7",
+    "logo": "assets/logos/snowflake.svg"
+  },
+  "subquadratic": {
+    "name": "Subquadratic",
+    "color": "#000000",
+    "logo": "assets/logos/subquadratic.svg"
+  },
+  "tii-uae": {
+    "name": "TII UAE",
+    "color": "#6502FF",
+    "logo": "assets/logos/tii.svg"
+  }
+}

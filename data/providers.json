@@ -1,0 +1,569 @@
+[
+  {
+    "slug": "amazon_bedrock",
+    "name": "Amazon Bedrock",
+    "logo": "/img/logos/aws.svg",
+    "releases": 69,
+    "currentReleases": 18,
+    "variants": 107,
+    "currentVariants": 26
+  },
+  {
+    "slug": "deepinfra",
+    "name": "DeepInfra",
+    "logo": "/img/logos/deepinfra.webp",
+    "releases": 62,
+    "currentReleases": 25,
+    "variants": 79,
+    "currentVariants": 30
+  },
+  {
+    "slug": "azure",
+    "name": "Microsoft Azure",
+    "logo": "/img/logos/microsoft.svg",
+    "releases": 61,
+    "currentReleases": 9,
+    "variants": 93,
+    "currentVariants": 12
+  },
+  {
+    "slug": "google",
+    "name": "Google",
+    "logo": "/img/logos/google.svg",
+    "releases": 42,
+    "currentReleases": 11,
+    "variants": 77,
+    "currentVariants": 25
+  },
+  {
+    "slug": "siliconflow",
+    "name": "SiliconFlow",
+    "logo": "/img/logos/siliconflow.png",
+    "releases": 33,
+    "currentReleases": 11,
+    "variants": 43,
+    "currentVariants": 12
+  },
+  {
+    "slug": "openai",
+    "name": "OpenAI",
+    "logo": "/img/logos/openai.svg",
+    "releases": 32,
+    "currentReleases": 8,
+    "variants": 96,
+    "currentVariants": 27
+  },
+  {
+    "slug": "parasail",
+    "name": "Parasail",
+    "logo": "/img/logos/parasail.svg",
+    "releases": 27,
+    "currentReleases": 12,
+    "variants": 33,
+    "currentVariants": 15
+  },
+  {
+    "slug": "fireworks",
+    "name": "Fireworks",
+    "logo": "/img/logos/fireworks.svg",
+    "releases": 25,
+    "currentReleases": 9,
+    "variants": 30,
+    "currentVariants": 9
+  },
+  {
+    "slug": "novita",
+    "name": "Novita",
+    "logo": "/img/logos/novita.svg",
+    "releases": 25,
+    "currentReleases": 4,
+    "variants": 33,
+    "currentVariants": 4
+  },
+  {
+    "slug": "coreweave",
+    "name": "CoreWeave",
+    "logo": "/img/logos/coreweave.svg",
+    "releases": 24,
+    "currentReleases": 13,
+    "variants": 34,
+    "currentVariants": 18
+  },
+  {
+    "slug": "gmi",
+    "name": "GMI",
+    "logo": "/img/logos/gmi.svg",
+    "releases": 24,
+    "currentReleases": 5,
+    "variants": 29,
+    "currentVariants": 5
+  },
+  {
+    "slug": "nebius",
+    "name": "Nebius",
+    "logo": "/img/logos/nebius.svg",
+    "releases": 22,
+    "currentReleases": 13,
+    "variants": 28,
+    "currentVariants": 16
+  },
+  {
+    "slug": "togetherai",
+    "name": "Together AI",
+    "logo": "/img/logos/togetherai.svg",
+    "releases": 22,
+    "currentReleases": 8,
+    "variants": 25,
+    "currentVariants": 9
+  },
+  {
+    "slug": "alibaba_cloud",
+    "name": "Alibaba Cloud",
+    "logo": "/img/logos/alibaba.svg",
+    "releases": 20,
+    "currentReleases": 11,
+    "variants": 32,
+    "currentVariants": 16
+  },
+  {
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "logo": "/img/logos/anthropic.svg",
+    "releases": 19,
+    "currentReleases": 4,
+    "variants": 64,
+    "currentVariants": 20
+  },
+  {
+    "slug": "baseten",
+    "name": "Baseten",
+    "logo": "/img/logos/baseten.svg",
+    "releases": 17,
+    "currentReleases": 9,
+    "variants": 23,
+    "currentVariants": 10
+  },
+  {
+    "slug": "digitalocean",
+    "name": "DigitalOcean",
+    "logo": "/img/logos/digitalocean.svg",
+    "releases": 16,
+    "currentReleases": 10,
+    "variants": 20,
+    "currentVariants": 11
+  },
+  {
+    "slug": "crusoe",
+    "name": "Crusoe",
+    "logo": "/img/logos/crusoe.svg",
+    "releases": 12,
+    "currentReleases": 8,
+    "variants": 17,
+    "currentVariants": 11
+  },
+  {
+    "slug": "modal",
+    "name": "Modal",
+    "logo": "/img/logos/modal.svg",
+    "releases": 12,
+    "currentReleases": 8,
+    "variants": 15,
+    "currentVariants": 8
+  },
+  {
+    "slug": "mistral",
+    "name": "Mistral",
+    "logo": "/img/logos/mistral.svg",
+    "releases": 11,
+    "currentReleases": 9,
+    "variants": 13,
+    "currentVariants": 11
+  },
+  {
+    "slug": "databricks",
+    "name": "Databricks",
+    "logo": "/img/logos/databricks.png",
+    "releases": 9,
+    "currentReleases": 5,
+    "variants": 12,
+    "currentVariants": 5
+  },
+  {
+    "slug": "scaleway",
+    "name": "Scaleway",
+    "logo": "/img/logos/scaleway.svg",
+    "releases": 9,
+    "currentReleases": 3,
+    "variants": 13,
+    "currentVariants": 3
+  },
+  {
+    "slug": "wafer",
+    "name": "Wafer",
+    "logo": "/img/logos/wafer.svg",
+    "releases": 9,
+    "currentReleases": 4,
+    "variants": 10,
+    "currentVariants": 4
+  },
+  {
+    "slug": "primalabs",
+    "name": "PrimaLabs",
+    "logo": "/img/logos/primalabs.svg",
+    "releases": 7,
+    "currentReleases": 5,
+    "variants": 7,
+    "currentVariants": 5
+  },
+  {
+    "slug": "sambanova",
+    "name": "SambaNova",
+    "logo": "/img/logos/sambanova.webp",
+    "releases": 7,
+    "currentReleases": 3,
+    "variants": 12,
+    "currentVariants": 5
+  },
+  {
+    "slug": "bitdeer",
+    "name": "Bitdeer AI",
+    "logo": "/img/logos/bitdeer.svg",
+    "releases": 6,
+    "currentReleases": 4,
+    "variants": 8,
+    "currentVariants": 5
+  },
+  {
+    "slug": "friendli-ai",
+    "name": "FriendliAI",
+    "logo": "/img/logos/friendliai.svg",
+    "releases": 6,
+    "currentReleases": 3,
+    "variants": 7,
+    "currentVariants": 4
+  },
+  {
+    "slug": "inclusionai",
+    "name": "InclusionAI",
+    "logo": "/img/logos/inclusionai.jpg",
+    "releases": 6,
+    "currentReleases": 2,
+    "variants": 6,
+    "currentVariants": 2
+  },
+  {
+    "slug": "meta",
+    "name": "Meta",
+    "logo": "/img/logos/meta.svg",
+    "releases": 6,
+    "currentReleases": 2,
+    "variants": 11,
+    "currentVariants": 5
+  },
+  {
+    "slug": "modular",
+    "name": "Modular",
+    "logo": "/img/logos/modular.svg",
+    "releases": 6,
+    "currentReleases": 3,
+    "variants": 9,
+    "currentVariants": 4
+  },
+  {
+    "slug": "xai",
+    "name": "SpaceXAI",
+    "logo": "/img/logos/spacexai.svg",
+    "releases": 6,
+    "currentReleases": 1,
+    "variants": 16,
+    "currentVariants": 3
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "logo": "/img/logos/deepseek.svg",
+    "releases": 5,
+    "currentReleases": 2,
+    "variants": 12,
+    "currentVariants": 5
+  },
+  {
+    "slug": "inco",
+    "name": "Inco",
+    "logo": "/img/logos/inco.svg",
+    "releases": 5,
+    "currentReleases": 4,
+    "variants": 6,
+    "currentVariants": 4
+  },
+  {
+    "slug": "kimi",
+    "name": "Kimi",
+    "logo": "/img/logos/kimi.jpg",
+    "releases": 5,
+    "currentReleases": 3,
+    "variants": 8,
+    "currentVariants": 4
+  },
+  {
+    "slug": "lithos-ai",
+    "name": "LithosAI",
+    "logo": "/img/logos/lithos-ai.svg",
+    "releases": 5,
+    "currentReleases": 3,
+    "variants": 5,
+    "currentVariants": 3
+  },
+  {
+    "slug": "multiverse-computing",
+    "name": "Multiverse Computing",
+    "logo": "/img/logos/multiversecomputing.svg",
+    "releases": 5,
+    "currentReleases": 2,
+    "variants": 6,
+    "currentVariants": 2
+  },
+  {
+    "slug": "stepfun",
+    "name": "StepFun",
+    "logo": "/img/logos/stepfun.svg",
+    "releases": 5,
+    "currentReleases": 1,
+    "variants": 5,
+    "currentVariants": 1
+  },
+  {
+    "slug": "cohere",
+    "name": "Cohere",
+    "logo": "/img/logos/cohere.svg",
+    "releases": 4,
+    "currentReleases": 3,
+    "variants": 4,
+    "currentVariants": 3
+  },
+  {
+    "slug": "groq",
+    "name": "Groq",
+    "logo": "/img/logos/groq.png",
+    "releases": 4,
+    "currentReleases": 3,
+    "variants": 6,
+    "currentVariants": 5
+  },
+  {
+    "slug": "hyperbolic",
+    "name": "Hyperbolic",
+    "logo": "/img/logos/hyperbolic.svg",
+    "releases": 4,
+    "currentReleases": 0,
+    "variants": 4,
+    "currentVariants": 0
+  },
+  {
+    "slug": "makora",
+    "name": "Makora",
+    "logo": "/img/logos/makora.svg",
+    "releases": 4,
+    "currentReleases": 4,
+    "variants": 5,
+    "currentVariants": 5
+  },
+  {
+    "slug": "verda",
+    "name": "Verda",
+    "logo": "/img/logos/verda.svg",
+    "releases": 4,
+    "currentReleases": 3,
+    "variants": 5,
+    "currentVariants": 3
+  },
+  {
+    "slug": "zai",
+    "name": "Z.ai",
+    "logo": "/img/logos/zai.svg",
+    "releases": 4,
+    "currentReleases": 2,
+    "variants": 7,
+    "currentVariants": 4
+  },
+  {
+    "slug": "minimax",
+    "name": "MiniMax",
+    "logo": "/img/logos/minimax.svg",
+    "releases": 3,
+    "currentReleases": 2,
+    "variants": 7,
+    "currentVariants": 6
+  },
+  {
+    "slug": "thinking-machines",
+    "name": "Thinking Machines",
+    "logo": "/img/logos/thinking-machines.svg",
+    "releases": 3,
+    "currentReleases": 2,
+    "variants": 4,
+    "currentVariants": 2
+  },
+  {
+    "slug": "upstage",
+    "name": "Upstage",
+    "logo": "/img/logos/upstage.svg",
+    "releases": 3,
+    "currentReleases": 2,
+    "variants": 3,
+    "currentVariants": 2
+  },
+  {
+    "slug": "xiaomi",
+    "name": "Xiaomi",
+    "logo": "/img/logos/xiaomi.svg",
+    "releases": 3,
+    "currentReleases": 2,
+    "variants": 3,
+    "currentVariants": 2
+  },
+  {
+    "slug": "inception",
+    "name": "Inception",
+    "logo": "/img/logos/inceptionlabs.svg",
+    "releases": 2,
+    "currentReleases": 1,
+    "variants": 2,
+    "currentVariants": 1
+  },
+  {
+    "slug": "liquid-ai",
+    "name": "Liquid AI",
+    "logo": "/img/logos/liquidai.svg",
+    "releases": 2,
+    "currentReleases": 2,
+    "variants": 2,
+    "currentVariants": 2
+  },
+  {
+    "slug": "reka-ai",
+    "name": "Reka AI",
+    "logo": "/img/logos/reka.svg",
+    "releases": 2,
+    "currentReleases": 1,
+    "variants": 2,
+    "currentVariants": 1
+  },
+  {
+    "slug": "replicate",
+    "name": "Replicate",
+    "logo": "/img/logos/replicate.jpg",
+    "releases": 2,
+    "currentReleases": 0,
+    "variants": 2,
+    "currentVariants": 0
+  },
+  {
+    "slug": "sarvam",
+    "name": "Sarvam",
+    "logo": "/img/logos/sarvam.svg",
+    "releases": 2,
+    "currentReleases": 1,
+    "variants": 2,
+    "currentVariants": 1
+  },
+  {
+    "slug": "systalyze",
+    "name": "Systalyze",
+    "logo": "/img/logos/systalyze.svg",
+    "releases": 2,
+    "currentReleases": 2,
+    "variants": 2,
+    "currentVariants": 2
+  },
+  {
+    "slug": "tencent",
+    "name": "Tencent",
+    "logo": "/img/logos/tencent.svg",
+    "releases": 2,
+    "currentReleases": 2,
+    "variants": 2,
+    "currentVariants": 2
+  },
+  {
+    "slug": "agnes-ng",
+    "name": "Agnes AI",
+    "logo": "/img/logos/sapiens.svg",
+    "releases": 1,
+    "currentReleases": 1,
+    "variants": 1,
+    "currentVariants": 1
+  },
+  {
+    "slug": "apodex",
+    "name": "Apodex",
+    "logo": "/img/logos/apodex.svg",
+    "releases": 1,
+    "currentReleases": 1,
+    "variants": 1,
+    "currentVariants": 1
+  },
+  {
+    "slug": "baidu",
+    "name": "Baidu",
+    "logo": "/img/logos/baidu.svg",
+    "releases": 1,
+    "currentReleases": 1,
+    "variants": 1,
+    "currentVariants": 1
+  },
+  {
+    "slug": "celeris",
+    "name": "Celeris",
+    "logo": "/img/logos/celeris.svg",
+    "releases": 1,
+    "currentReleases": 1,
+    "variants": 1,
+    "currentVariants": 1
+  },
+  {
+    "slug": "cerebras",
+    "name": "Cerebras",
+    "logo": "/img/logos/cerebras.png",
+    "releases": 1,
+    "currentReleases": 1,
+    "variants": 2,
+    "currentVariants": 2
+  },
+  {
+    "slug": "ifm",
+    "name": "Institute of Foundation Models",
+    "logo": "/img/logos/ifm.svg",
+    "releases": 1,
+    "currentReleases": 1,
+    "variants": 1,
+    "currentVariants": 1
+  },
+  {
+    "slug": "openbmb",
+    "name": "OpenBMB",
+    "logo": "/img/logos/openbmb.svg",
+    "releases": 1,
+    "currentReleases": 1,
+    "variants": 1,
+    "currentVariants": 1
+  },
+  {
+    "slug": "subquadratic",
+    "name": "Subquadratic",
+    "logo": "/img/logos/subquadratic.svg",
+    "releases": 1,
+    "currentReleases": 1,
+    "variants": 1,
+    "currentVariants": 1
+  },
+  {
+    "slug": "supernova",
+    "name": "Supernova",
+    "logo": "/img/logos/supernova-labs.svg",
+    "releases": 1,
+    "currentReleases": 0,
+    "variants": 2,
+    "currentVariants": 0
+  }
+]

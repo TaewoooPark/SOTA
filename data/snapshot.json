@@ -1,0 +1,222 @@
+{
+  "highest": [
+    {
+      "id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+      "slug": "claude-opus-5-6",
+      "name": "Claude Opus 5.6 (max)",
+      "score": 65.2297308162856,
+      "time": 27.49521358803979,
+      "cost": 11.535681983331163,
+      "checkered": false
+    },
+    {
+      "id": "593f2d23-247b-41c9-a679-cebd225f0a9a",
+      "slug": "claude-fable-5-2",
+      "name": "Claude Fable 5.2 (max)",
+      "score": 61.8857992847575,
+      "time": 51.278671575255366,
+      "cost": 32.67072707296444,
+      "checkered": false
+    },
+    {
+      "id": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra (max)",
+      "score": 61.4582919833131,
+      "time": 16.01400540608956,
+      "cost": 8.705127900525158,
+      "checkered": false
+    },
+    {
+      "id": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
+      "slug": "gemini-4-neon",
+      "name": "Gemini 4 Neon (xhigh)",
+      "score": 59.3904493611637,
+      "time": 22.050783764642937,
+      "cost": 10.809636799319719,
+      "checkered": false
+    },
+    {
+      "id": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
+      "slug": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol (max)",
+      "score": 53.8089402758824,
+      "time": 9.386181983028136,
+      "cost": 1.142096342383229,
+      "checkered": false
+    },
+    {
+      "id": "e994a6e0-d36b-4dab-8ae1-c1b469e4d9e2",
+      "slug": "muse-wonder-full",
+      "name": "Muse Wonder Full (max)",
+      "score": 46.4893123212574,
+      "time": null,
+      "cost": null,
+      "checkered": true
+    },
+    {
+      "id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+      "slug": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro (max)",
+      "score": 43.1575362954712,
+      "time": 38.15324293754377,
+      "cost": 4.552916161504331,
+      "checkered": false
+    },
+    {
+      "id": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+      "slug": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash 1214 (max)",
+      "score": 39.5650351114304,
+      "time": 22.1867301762126,
+      "cost": 1.1724037547535622,
+      "checkered": false
+    },
+    {
+      "id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
+      "slug": "qwen4-max",
+      "name": "Qwen4 Max",
+      "score": 39.4395314368925,
+      "time": 24.103964653007218,
+      "cost": 2.38276618713273,
+      "checkered": false
+    },
+    {
+      "id": "44cb7922-27b5-4333-b054-108e6178a519",
+      "slug": "mistral-5-0-flash",
+      "name": "Mistral 5 Flash (max)",
+      "score": 36.7367742815907,
+      "time": 13.829243671129985,
+      "cost": 0.9659074401496406,
+      "checkered": false
+    },
+    {
+      "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
+      "slug": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "score": 35.0742516666963,
+      "time": 10.059629160069665,
+      "cost": 2.1539456936012806,
+      "checkered": false
+    },
+    {
+      "id": "59627802-1546-422c-9a65-65b61c022d36",
+      "slug": "grok-4-7",
+      "name": "Grok 4.7 (xhigh)",
+      "score": 34.3925547933829,
+      "time": 32.41958335741624,
+      "cost": 16.07420288410139,
+      "checkered": false
+    }
+  ],
+  "api": [
+    {
+      "id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+      "slug": "claude-opus-5-6",
+      "name": "Claude Opus 5.6 (medium)",
+      "score": 58.9123694324357,
+      "time": 4.861204098163134,
+      "cost": 1.6224370061720166,
+      "checkered": false
+    },
+    {
+      "id": "fdc1913b-9497-45ef-83f7-17dae756f37e",
+      "slug": "claude-fable-5-2",
+      "name": "Claude Fable 5.2 (high)",
+      "score": 58.0533971742478,
+      "time": 18.90129931906705,
+      "cost": 11.003059116911079,
+      "checkered": false
+    },
+    {
+      "id": "9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421",
+      "slug": "gemini-4-neon",
+      "name": "Gemini 4 Neon (high)",
+      "score": 56.8318463351923,
+      "time": 14.200016341010048,
+      "cost": 4.3636853556481725,
+      "checkered": false
+    },
+    {
+      "id": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra (medium)",
+      "score": 53.6787721354343,
+      "time": 2.953789138474437,
+      "cost": 1.2046366794000396,
+      "checkered": false
+    },
+    {
+      "id": "82b37079-56d9-4451-8a1a-22b0a921f4f8",
+      "slug": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol (medium)",
+      "score": 47.8942122420326,
+      "time": 3.7077892251535345,
+      "cost": 0.47363610343910506,
+      "checkered": false
+    },
+    {
+      "id": "e994a6e0-d36b-4dab-8ae1-c1b469e4d9e2",
+      "slug": "muse-wonder-full",
+      "name": "Muse Wonder Full (max)",
+      "score": 46.4893123212574,
+      "time": null,
+      "cost": null,
+      "checkered": true
+    },
+    {
+      "id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+      "slug": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro (max)",
+      "score": 43.1575362954712,
+      "time": 38.15324293754377,
+      "cost": 4.552916161504331,
+      "checkered": false
+    },
+    {
+      "id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
+      "slug": "qwen4-max",
+      "name": "Qwen4 Max",
+      "score": 39.4395314368925,
+      "time": 24.103964653007218,
+      "cost": 2.38276618713273,
+      "checkered": false
+    },
+    {
+      "id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
+      "slug": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash 1214 (high)",
+      "score": 37.4344274081691,
+      "time": 20.902425200777408,
+      "cost": 1.1384999229271155,
+      "checkered": false
+    },
+    {
+      "id": "44cb7922-27b5-4333-b054-108e6178a519",
+      "slug": "mistral-5-0-flash",
+      "name": "Mistral 5 Flash (max)",
+      "score": 36.7367742815907,
+      "time": 13.829243671129985,
+      "cost": 0.9659074401496406,
+      "checkered": false
+    },
+    {
+      "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
+      "slug": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "score": 35.0742516666963,
+      "time": 10.059629160069665,
+      "cost": 2.1539456936012806,
+      "checkered": false
+    },
+    {
+      "id": "272f5f03-aea9-4675-a244-2b753b618cdf",
+      "slug": "grok-4-7",
+      "name": "Grok 4.7 (high)",
+      "score": 33.6937905364694,
+      "time": 27.26823633533739,
+      "cost": 13.132143712540891,
+      "checkered": false
+    }
+  ]
+}

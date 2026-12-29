@@ -1,0 +1,782 @@
+{
+  "asr": [
+    [
+      "2022-12-08",
+      "Whisper Large v2",
+      "openai",
+      4.0276
+    ],
+    [
+      "2023-05-01",
+      "Chirp",
+      "google",
+      7.092
+    ],
+    [
+      "2023-09-19",
+      "Nova-2",
+      "deepgram",
+      5.0169
+    ],
+    [
+      "2023-11-06",
+      "Whisper Large v3",
+      "openai",
+      3.9344
+    ],
+    [
+      "2023-11-26",
+      "Amazon Transcribe",
+      "aws",
+      4.0334
+    ],
+    [
+      "2024-10-01",
+      "Whisper Large v3 Turbo",
+      "openai",
+      4.483
+    ],
+    [
+      "2024-10-30",
+      "Universal",
+      "assemblyai",
+      3.7627
+    ],
+    [
+      "2025-02-12",
+      "Nova-3",
+      "deepgram",
+      3.3128
+    ],
+    [
+      "2025-03-17",
+      "Chirp 3",
+      "google",
+      4.2537
+    ],
+    [
+      "2025-03-20",
+      "GPT Transcribe",
+      "openai",
+      3.2459
+    ],
+    [
+      "2025-04-02",
+      "Solaria-1",
+      "gladia",
+      3.9002
+    ],
+    [
+      "2025-07-15",
+      "Mistral Voxtral Small",
+      "mistral",
+      2.6943
+    ],
+    [
+      "2025-07-15",
+      "Voxtral Mini",
+      "mistral",
+      3.6924
+    ],
+    [
+      "2025-07-17",
+      "Canary Qwen 2.5B",
+      "nvidia",
+      4.1624
+    ],
+    [
+      "2025-12-17",
+      "Gemini 3 Flash (High)",
+      "google",
+      2.7946
+    ],
+    [
+      "2026-01-01",
+      "Smallest AI Pulse Pro",
+      "smallestai",
+      3.3507
+    ],
+    [
+      "2026-01-09",
+      "Scribe v2",
+      "elevenlabs",
+      2.1135
+    ],
+    [
+      "2026-02-18",
+      "Smallest AI Pulse",
+      "smallestai",
+      3.276
+    ],
+    [
+      "2026-02-19",
+      "Gemini 3.1 Pro Preview (High)",
+      "google",
+      2.7418
+    ],
+    [
+      "2026-06-02",
+      "MAI-Transcribe-1.5",
+      "microsoft-ai",
+      2.2936
+    ],
+    [
+      "2026-06-03",
+      "Fun-Realtime-ASR-preview",
+      "alibaba",
+      1.6698
+    ],
+    [
+      "2026-06-10",
+      "Solaria-3",
+      "gladia",
+      3.1542
+    ],
+    [
+      "2026-08-26",
+      "Gemini 3.5 Transcribe",
+      "google",
+      2.543
+    ],
+    [
+      "2026-09-03",
+      "MAI-Transcribe-2",
+      "microsoft-ai",
+      1.9719
+    ],
+    [
+      "2026-09-14",
+      "StepAudio 3 ASR",
+      "stepfun",
+      2.4646
+    ],
+    [
+      "2026-09-18",
+      "Grok Voice Transcribe 2.0",
+      "xai",
+      2.234
+    ],
+    [
+      "2026-10-12",
+      "Zoom Scribe V2 Pro",
+      "zoom",
+      2.6846
+    ],
+    [
+      "2026-11-10",
+      "Rumble-2",
+      "reson8",
+      2.6204
+    ],
+    [
+      "2026-11-10",
+      "Scribe v3",
+      "elevenlabs",
+      1.8711
+    ],
+    [
+      "2026-11-11",
+      "Zoom Scribe V2.1 Pro",
+      "zoom",
+      1.9754
+    ],
+    [
+      "2026-11-12",
+      "SOV-Transcribe-1",
+      "salesforce",
+      2.1655
+    ],
+    [
+      "2026-11-18",
+      "AssemblyAI-STT-3.7",
+      "assemblyai",
+      2.435
+    ],
+    [
+      "2026-12-03",
+      "MAI-Transcribe-2.5",
+      "microsoft-ai",
+      1.8812
+    ],
+    [
+      "2026-12-07",
+      "Cohere Transcribe 2",
+      "cohere",
+      2.2875
+    ],
+    [
+      "2026-12-10",
+      "Gemini Transcribe 1",
+      "google",
+      2.1378
+    ],
+    [
+      "2026-12-21",
+      "Mistral Voxtral Small Transcribe 3.1",
+      "mistral",
+      1.9606
+    ],
+    [
+      "2026-12-24",
+      "Seed ASR 2.5",
+      "bytedance-seed",
+      1.5909
+    ]
+  ],
+  "tts": [
+    [
+      "2023-08-22",
+      "Multilingual v2",
+      "elevenlabs",
+      1003.18,
+      11.0
+    ],
+    [
+      "2023-11-08",
+      "XTTS v2",
+      "coqui",
+      834.2,
+      15.0
+    ],
+    [
+      "2024-04-01",
+      "OpenVoice v2",
+      "openvoice",
+      821.12,
+      16.0
+    ],
+    [
+      "2024-07-19",
+      "Turbo v2.5",
+      "elevenlabs",
+      976.91,
+      12.0
+    ],
+    [
+      "2024-12-18",
+      "Flash v2.5",
+      "elevenlabs",
+      984.8,
+      11.0
+    ],
+    [
+      "2025-05-28",
+      "Chatterbox",
+      "resembleai",
+      934.03,
+      13.0
+    ],
+    [
+      "2025-06-03",
+      "OpenAudio S1",
+      "fishaudio",
+      1000,
+      0.0
+    ],
+    [
+      "2025-10-29",
+      "Sonic 3",
+      "cartesia",
+      955.76,
+      12.0
+    ],
+    [
+      "2026-02-02",
+      "Eleven v3",
+      "elevenlabs",
+      1074.3,
+      10.0
+    ],
+    [
+      "2026-02-14",
+      "Speech 2.8 HD",
+      "minimax",
+      1030.9,
+      11.0
+    ],
+    [
+      "2026-02-14",
+      "Speech 2.8 Turbo",
+      "minimax",
+      1025.2,
+      10.0
+    ],
+    [
+      "2026-02-19",
+      "SIMBA 3.0",
+      "speechifyai",
+      1039.63,
+      11.0
+    ],
+    [
+      "2026-03-10",
+      "Fish Audio S2 Pro",
+      "fishaudio",
+      1008.65,
+      10.0
+    ],
+    [
+      "2026-03-16",
+      "xAI Text to Speech",
+      "xai",
+      1068.01,
+      10.0
+    ],
+    [
+      "2026-03-26",
+      "Voxtral TTS",
+      "mistral",
+      1002.6,
+      11.0
+    ],
+    [
+      "2026-04-30",
+      "StepAudio 2.5 TTS",
+      "stepfun",
+      1077.91,
+      10.0
+    ],
+    [
+      "2026-05-04",
+      "Sonic 3.5",
+      "cartesia",
+      1119.96,
+      10.0
+    ],
+    [
+      "2026-07-01",
+      "Simba 3.2",
+      "speechifyai",
+      1081.17,
+      10.0
+    ],
+    [
+      "2026-08-17",
+      "Sonic 3.6",
+      "cartesia",
+      1158.67,
+      10.0
+    ],
+    [
+      "2026-08-19",
+      "v3 Conversational",
+      "elevenlabs",
+      1068.17,
+      11.0
+    ],
+    [
+      "2026-08-25",
+      "Realtime TTS-2 Flash",
+      "inworld",
+      1066.38,
+      10.0
+    ],
+    [
+      "2026-08-31",
+      "Realtime TTS-2",
+      "inworld",
+      1146.69,
+      10.0
+    ],
+    [
+      "2026-09-18",
+      "Qwen-Audio-3.1-TTS-Flash",
+      "alibaba",
+      1220.85,
+      17.0
+    ],
+    [
+      "2026-09-28",
+      "Eleven v4",
+      "elevenlabs",
+      1158.69,
+      10.0
+    ],
+    [
+      "2026-09-28",
+      "Eleven v4 Turbo",
+      "elevenlabs",
+      1159.54,
+      10.0
+    ],
+    [
+      "2026-10-09",
+      "HeyGen Voice",
+      "heygen",
+      1190.45,
+      11.0
+    ],
+    [
+      "2026-10-21",
+      "HeyGen Voice Turbo",
+      "heygen",
+      1188.42,
+      12.0
+    ],
+    [
+      "2026-10-21",
+      "Qwen-Audio-3.1-TTS-Plus",
+      "alibaba",
+      1214.3,
+      14.0
+    ],
+    [
+      "2026-10-28",
+      "AssemblyAI-TTS-1",
+      "assemblyai",
+      1085.99,
+      13.0
+    ],
+    [
+      "2026-10-29",
+      "Lightning V3.1 Pro (Oct 2026)",
+      "smallestai",
+      1100.9,
+      12.0
+    ],
+    [
+      "2026-11-03",
+      "Simba 3.5",
+      "speechifyai",
+      1183.56,
+      13.0
+    ],
+    [
+      "2026-11-19",
+      "StepAudio 3 TTS",
+      "stepfun",
+      1136.58,
+      13.0
+    ],
+    [
+      "2026-12-02",
+      "Fish Audio S3 Pro",
+      "fishaudio",
+      1171.86,
+      15.0
+    ],
+    [
+      "2026-12-11",
+      "QwenAudio4-TTS-Preview",
+      "alibaba",
+      1264.96,
+      17.0
+    ],
+    [
+      "2026-12-15",
+      "MOSS-TTS-2.0-Pro-Preview",
+      "mosi-ai",
+      1245.18,
+      17.0
+    ],
+    [
+      "2026-12-21",
+      "Mistral Voxtral 3.1 TTS",
+      "mistral",
+      1164.4,
+      16.0
+    ]
+  ],
+  "live": {
+    "2026-07-03": [
+      [
+        "GPT-Realtime-2 (High)",
+        "openai",
+        77.216
+      ],
+      [
+        "Grok Voice Think Fast 1.0",
+        "xai",
+        75.674
+      ],
+      [
+        "GPT-Realtime-1.5",
+        "openai",
+        71.975
+      ],
+      [
+        "Gemini 3.1 Flash - High",
+        "google",
+        69.542
+      ],
+      [
+        "GPT-Realtime-2 (Minimal)",
+        "openai",
+        66.215
+      ],
+      [
+        "Grok Voice Agent",
+        "xai",
+        64.11
+      ],
+      [
+        "Deepslate Opal",
+        "deepslate",
+        62.757
+      ],
+      [
+        "GPT Realtime Mini (Oct 2025)",
+        "openai",
+        58.135
+      ],
+      [
+        "Gemini 3.1 Flash - Minimal",
+        "google",
+        56.599
+      ]
+    ],
+    "2026-08-31": [
+      [
+        "Grok Voice Think Fast 2.0 High",
+        "xai",
+        78.989
+      ],
+      [
+        "GPT-Realtime-2.1 High",
+        "openai",
+        73.875
+      ],
+      [
+        "GPT-Realtime-2 (High)",
+        "openai",
+        73.639
+      ],
+      [
+        "Grok Voice Think Fast 1.0",
+        "xai",
+        72.347
+      ],
+      [
+        "Gemini 3.1 Flash Live High",
+        "google",
+        71.472
+      ],
+      [
+        "GPT-Realtime-1.5",
+        "openai",
+        70.332
+      ],
+      [
+        "GPT-Realtime-2.1 Minimal",
+        "openai",
+        70.299
+      ],
+      [
+        "Qwen Audio 3.0 Realtime Plus",
+        "alibaba",
+        66.848
+      ],
+      [
+        "Qwen Audio 3.0 Realtime Flash",
+        "alibaba",
+        64.225
+      ],
+      [
+        "Gemini 3.1 Flash Live Minimal",
+        "google",
+        63.907
+      ]
+    ],
+    "2026-10-31": [
+      [
+        "Phonic 1 (High)",
+        "phonic",
+        87.083
+      ],
+      [
+        "Grok Voice 3.0",
+        "xai",
+        86.889
+      ],
+      [
+        "GPT-Live-1 (Astra, medium)",
+        "openai",
+        83.153
+      ],
+      [
+        "Gemini 3.8 Live Extended Thinking (High)",
+        "google",
+        82.583
+      ],
+      [
+        "Grok Voice 2.0",
+        "xai",
+        81.344
+      ],
+      [
+        "GPT-Live-1 (Sol, low)",
+        "openai",
+        80.081
+      ],
+      [
+        "Eleven Realtime v1 Max",
+        "elevenlabs",
+        77.324
+      ],
+      [
+        "GPT-Realtime-2.1 High",
+        "openai",
+        75.165
+      ],
+      [
+        "Gemini 3.8 Live",
+        "google",
+        74.522
+      ],
+      [
+        "Grok Voice 1.0",
+        "xai",
+        73.733
+      ]
+    ],
+    "2026-12-28": [
+      [
+        "Gemini Live Duplex 1 (Medium)",
+        "google",
+        90.865
+      ],
+      [
+        "Phonic 1.1 (High)",
+        "phonic",
+        90.179
+      ],
+      [
+        "Gemini Live 1 (High)",
+        "google",
+        89.615
+      ],
+      [
+        "GPT-Live-1.2 (Astra, high)",
+        "openai",
+        88.299
+      ],
+      [
+        "Muse Realtime Voice",
+        "meta",
+        86.616
+      ],
+      [
+        "Grok Voice 3.0",
+        "xai",
+        85.503
+      ],
+      [
+        "Realtime1-Mini",
+        "fishaudio",
+        84.935
+      ],
+      [
+        "Eleven Realtime v1 Max",
+        "elevenlabs",
+        80.234
+      ],
+      [
+        "Qwen Audio 3.0 Realtime Plus",
+        "alibaba",
+        75.455
+      ]
+    ]
+  },
+  "brands": {
+    "elevenlabs": {
+      "name": "ElevenLabs",
+      "color": "#30C695",
+      "logo": "assets/speech/elevenlabs.svg"
+    },
+    "microsoft-ai": {
+      "name": "Microsoft AI",
+      "color": "#5F4E41",
+      "logo": "assets/speech/microsoft-ai.svg"
+    },
+    "zoom": {
+      "name": "Zoom",
+      "color": "#0B5CFF",
+      "logo": "assets/speech/zoom.svg"
+    },
+    "assemblyai": {
+      "name": "AssemblyAI",
+      "color": "#5A70EC",
+      "logo": "assets/speech/assemblyai.png"
+    },
+    "reson8": {
+      "name": "Reson8",
+      "color": "#000000",
+      "logo": "assets/speech/reson8.svg"
+    },
+    "gladia": {
+      "name": "Gladia",
+      "color": "#543462",
+      "logo": "assets/speech/gladia.svg"
+    },
+    "smallestai": {
+      "name": "Smallest.ai",
+      "color": "#123233",
+      "logo": "assets/speech/smallestai.svg"
+    },
+    "deepgram": {
+      "name": "Deepgram",
+      "color": "#E141FF",
+      "logo": "assets/speech/deepgram.svg"
+    },
+    "salesforce": {
+      "name": "Salesforce",
+      "color": "#0E9DDA",
+      "logo": "assets/speech/salesforce.svg"
+    },
+    "phonic": {
+      "name": "Phonic",
+      "color": "#C2410C",
+      "logo": "assets/speech/phonic.svg"
+    },
+    "cartesia": {
+      "name": "Cartesia",
+      "color": "#000000",
+      "logo": "assets/speech/cartesia.svg"
+    },
+    "heygen": {
+      "name": "HeyGen",
+      "color": "#00C3FF",
+      "logo": "assets/speech/heygen.svg"
+    },
+    "fishaudio": {
+      "name": "Fish Audio",
+      "color": "#39C5BB",
+      "logo": "assets/speech/fishaudio.svg"
+    },
+    "inworld": {
+      "name": "Inworld",
+      "color": "#02553f",
+      "logo": "assets/speech/inworld.svg"
+    },
+    "speechifyai": {
+      "name": "SpeechifyAI",
+      "color": "#3137fc",
+      "logo": "assets/speech/speechifyai.svg"
+    },
+    "openvoice": {
+      "name": "OpenVoice",
+      "color": "#293BB4",
+      "logo": "assets/speech/openvoice.svg"
+    },
+    "mosi-ai": {
+      "name": "MOSS AI",
+      "color": "#000000",
+      "logo": "assets/speech/mosi.svg"
+    },
+    "resembleai": {
+      "name": "Resemble AI",
+      "color": "#48d1a1",
+      "logo": "assets/speech/resembleai.jpg"
+    },
+    "coqui": {
+      "name": "Coqui",
+      "color": "#5EAE91",
+      "logo": "assets/speech/coqui.png"
+    },
+    "deepslate": {
+      "name": "Deepslate",
+      "color": "#006668",
+      "logo": "assets/speech/deepslate.png"
+    }
+  }
+}
